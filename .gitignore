@@ -1,2 +1,4 @@
 .DS_Store
-
+game_state.jsonl
+game_events.json
+__pycache__/
